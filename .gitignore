@@ -1,0 +1,12 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv
+venv/
+env/
+
+# Mac system files
+.DS_Store
+
+# Output files (Don't share scraped data)
+*.csv
