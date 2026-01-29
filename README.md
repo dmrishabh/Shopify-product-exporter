@@ -16,31 +16,31 @@ This is useful for:
 ## 📦 Installation
 
 1. Clone this repository:
-   \`\`\`bash
+   ```bash
    git clone https://github.com/YOUR-USERNAME/shopify-product-exporter.git
    cd shopify-product-exporter
-   \`\`\`
+   ```
 
 2. Create a virtual environment (recommended):
-   \`\`\`bash
+   ```bash
    python3 -m venv venv
    source venv/bin/activate
-   \`\`\`
+   ```
 
 3. Install dependencies:
-   \`\`\`bash
+   ```bash
    pip install -r requirements.txt
-   \`\`\`
+   ```
 
 ## 🛠️ Usage
 
 Run the script and paste the target Shopify URL when prompted:
 
-\`\`\`bash
+```bash
 python3 shopify_export_tool.py
-\`\`\`
+```
 
-The script will generate \`shopify_import_ready.csv\`. You can upload this file directly to **Shopify Admin > Products > Import**.
+The script will generate `shopify_import_ready.csv`. You can upload this file directly to **Shopify Admin > Products > Import**.
 
 ## ⚠️ Disclaimer
 This tool is for educational purposes and data migration of your own stores. Please respect the Terms of Service of any website you visit.
